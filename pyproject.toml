@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=73"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "analytics-agent"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=1.0.6",
+    "langchain-openai>=0.3.0",
+    "langchain-mcp-adapters>=0.1.0",
+    "langgraph-cli[inmem]>=0.4.0",
+    "python-dotenv>=1.2.0",
+    "psycopg2-binary>=2.9.0",
+    "pymongo>=4.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["analytics_agent*"]
